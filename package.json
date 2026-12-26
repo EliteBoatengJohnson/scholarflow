@@ -1,0 +1,16 @@
+{
+  "name": "scholarflow-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Multitenant School Management System (ScholarFlow) — Next.js App Router frontend & ASP.NET Core backend monorepo.",
+  "workspaces": [
+    "apps/web"
+  ],
+  "scripts": {
+    "dev": "npm --workspace=apps/web run dev",
+    "build": "npm --workspace=apps/web run build",
+    "start": "npm --workspace=apps/web run start",
+    "lint": "npm --workspace=apps/web run lint",
+    "typecheck": "npm --workspace=apps/web run typecheck"
+  }
+}
